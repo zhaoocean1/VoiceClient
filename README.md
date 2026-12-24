@@ -48,12 +48,16 @@ Both replies have the same emotion cue (*slightly dissatisfied*) and expression 
 
 ## Bilingual transcripts
 
-Both speakers are simulated. Expand a case to read consecutive turns in the original Mandarin and in English. Each timestamp marks the start of an utterance within the excerpt.
+Both speakers are simulated. Open a recording and expand the transcript below it to follow the conversation in Mandarin and English. Timestamps start at the beginning of each clip. The 0.32-second pauses between speakers were added for playback.
 
-<details>
-<summary><strong>S02 · Late to the morning meeting</strong> &nbsp; / &nbsp; 早会迟到 · Turns 10–12</summary>
+### S02 · Late to the morning meeting / 早会迟到
+
+[**S02.wav**](S02.wav) &nbsp; · &nbsp; 32.8 s &nbsp; · &nbsp; Turns 10–12 &nbsp; · &nbsp; [Download WAV](S02.wav?raw=true)
 
 A crowded subway delayed the client. The meeting had already started when they walked in.
+
+<details>
+<summary><strong>Mandarin &amp; English transcript · 中英对照</strong></summary>
 
 **Counselor · Turn 10** &nbsp; `00:00.0`
 
@@ -89,10 +93,14 @@ Mm… It wasn’t just the crowding. What really got to me was walking in and se
 
 </details>
 
-<details>
-<summary><strong>S03 · What counts as initiative?</strong> &nbsp; / &nbsp; 实习评语 · Turns 4–5</summary>
+### S03 · What counts as initiative? / 实习评语
+
+[**S03.wav**](S03.wav) &nbsp; · &nbsp; 50.5 s &nbsp; · &nbsp; Turns 4–5 &nbsp; · &nbsp; [Download WAV](S03.wav?raw=true)
 
 With two weeks left in a clinical internship, the client received a written evaluation that read “lacks initiative.” The supervisor left without explaining.
+
+<details>
+<summary><strong>Mandarin &amp; English transcript · 中英对照</strong></summary>
 
 **Counselor · Turn 4** &nbsp; `00:00.0`
 
@@ -118,10 +126,14 @@ Different?<br>If he meant something different, he could’ve said so before he w
 
 </details>
 
-<details>
-<summary><strong>S06 · Asking the teacher</strong> &nbsp; / &nbsp; 家校沟通 · Turns 14–15</summary>
+### S06 · Asking the teacher / 家校沟通
+
+[**S06.wav**](S06.wav) &nbsp; · &nbsp; 37.9 s &nbsp; · &nbsp; Turns 14–15 &nbsp; · &nbsp; [Download WAV](S06.wav?raw=true)
 
 The client’s child stays up late doing homework. The counselor first asks how the parent might approach the teacher, then suggests a specific way to ask.
+
+<details>
+<summary><strong>Mandarin &amp; English transcript · 中英对照</strong></summary>
 
 **Counselor · Turn 14** &nbsp; `00:00.0`
 
