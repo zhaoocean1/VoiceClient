@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 390" width="1440" height="390" role="img" aria-labelledby="title desc">
+  <title id="title">VoiceClient — A Client Simulation Framework for Counselor Training</title>
+  <desc id="desc">S06. Amplitude envelopes of a repeated Mandarin reply, plotted on a common scale in 30 ms intervals. Turn 14 lasts 3.60 seconds and turn 15 lasts 4.32 seconds.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#102D3F"/><stop offset="1" stop-color="#0D1B2B"/></linearGradient>
+    <radialGradient id="light" cx=".04" cy=".92" r=".73"><stop stop-color="#0C706A" stop-opacity=".6"/><stop offset="1" stop-color="#196E75" stop-opacity="0"/></radialGradient>
+    <pattern id="dot" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.2" fill="#9FCBCD" opacity=".12"/></pattern>
+  </defs>
+  <rect width="1440" height="390" rx="24" fill="url(#night)"/>
+  <rect width="1440" height="390" rx="24" fill="url(#light)"/>
+  <rect x="714" width="726" height="390" rx="24" fill="url(#dot)"/>
+  <path stroke="#7faaa9" stroke-width="1.4" opacity=".38" d="M705 56V334"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(65 53)" fill="none" stroke="#82F0D2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M16 1h39q15 0 15 15v19q0 15-15 15H32L15 61V50Q1 50 1 35V16Q1 1 16 1Z" stroke-width="4.2"/>
+      <path d="M16 22v7m10-14v21m10-26v30m10-23v16m10-12v8" stroke-width="4.6"/>
+    </g>
+    <text x="158" y="88" fill="#99EFD7" font-size="21" letter-spacing="3.3" font-weight="600">SPOKEN DIALOGUE</text>
+    <text x="60" y="216" fill="#FAFCFA" font-weight="700" font-size="103" letter-spacing="-5">Voice<tspan fill="#86E8CE">Client</tspan></text>
+    <text x="66" y="282" font-size="34" fill="#EDF5F4">A Client Simulation Framework</text>
+    <text x="66" y="327" font-size="34" fill="#EDF5F4">for Counselor Training</text>
+  <g>
+    <text x="770" y="78" fill="#77E8CB" font-size="24" font-weight="600">Turn 14</text>
+    <circle cx="875" cy="70" r="2.6" fill="#85a9aa"/>
+    <text x="896" y="78" fill="#EEF6F6" font-size="24">Uncertainty</text>
+    <text x="1372" y="78" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="22" fill="#77E8CB">3.60 s</text>
+    <path d="M770 142H1372" stroke="#A6C7C9" stroke-opacity=".27" stroke-dasharray="3 6" stroke-width="1.6"/>
+    <path d="M772.1 138.3v7.4M776.3 132.7v18.6M780.4 140.9v2.1M784.6 137.0v10.0M788.8 107.3v69.3M792.9 96.3v91.4M797.1 107.3v69.4M801.3 116.3v51.3M805.4 113.9v56.2M809.6 109.8v64.4M813.8 120.1v43.9M818.0 114.7v54.6M822.1 106.1v71.9M826.3 114.7v54.6M830.5 131.2v21.6M834.6 130.7v22.6M838.8 104.8v74.5M843.0 108.9v66.2M847.1 116.6v50.7M851.3 129.9v24.2M855.5 131.7v20.5M859.7 116.6v50.8M863.8 102.9v78.3M868.0 109.8v64.4M872.2 123.4v37.2M876.3 135.4v13.1M880.5 133.0v18.1M884.7 115.7v52.7M888.8 121.9v40.2M893.0 133.3v17.4M897.2 128.7v26.7M901.4 109.1v65.8M905.5 117.3v49.5M909.7 135.1v13.7M913.9 112.7v58.6M918.0 113.8v56.4M922.2 123.8v36.3M926.4 125.6v32.7M930.5 125.2v33.6M934.7 121.2v41.5M938.9 117.2v49.6M943.1 107.2v69.7M947.2 104.9v74.2M951.4 105.5v72.9M955.6 109.4v65.3M959.7 116.5v51.1M963.9 123.8v36.4M968.1 137.6v8.8M972.2 139.2v5.7M976.4 140.7v2.5M980.6 141.0v1.9M984.8 140.9v2.1M988.9 140.7v2.6M993.1 140.5v2.9M997.3 140.5v3.0M1001.4 140.5v2.9M1005.6 140.7v2.7M1009.8 141.0v2.1M1013.9 141.0v2.0M1018.1 141.0v1.9M1022.3 140.9v2.3M1026.5 127.5v29.0M1030.6 114.2v55.6M1034.8 98.9v86.2M1039.0 98.3v87.4M1043.1 105.4v73.1M1047.3 105.0v73.9M1051.5 103.8v76.3M1055.6 118.4v47.2M1059.8 117.2v49.6M1064.0 124.7v34.6M1068.2 101.8v80.4M1072.3 97.8v88.4M1076.5 100.0v83.9M1080.7 108.6v66.8M1084.8 102.6v78.8M1089.0 108.7v66.7M1093.2 112.7v58.7M1097.3 107.5v69.0M1101.5 106.8v70.4M1105.7 112.4v59.2M1109.9 122.8v38.4M1114.0 128.4v27.3M1118.2 128.8v26.3M1122.4 128.2v27.5M1126.5 117.2v49.6M1130.7 123.6v36.8M1134.9 132.8v18.5M1139.0 133.6v16.8M1143.2 105.3v73.4M1147.4 105.4v73.2M1151.6 123.8v36.5M1155.7 101.5v81.0M1159.9 106.3v71.5M1164.1 112.5v58.9M1168.2 105.6v72.7M1172.4 112.0v59.9M1176.6 124.4v35.1M1180.7 130.1v23.8M1184.9 130.7v22.6M1189.1 129.5v24.9M1193.3 112.8v58.4M1197.4 115.5v53.1M1201.6 131.7v20.7M1205.8 135.7v12.6M1209.9 110.5v62.9M1214.1 105.2v73.6M1218.3 100.2v83.7M1222.4 101.4v81.3M1226.6 107.7v68.7M1230.8 126.8v30.3M1235.0 136.9v10.3M1239.1 139.2v5.5M1243.3 141.1v1.9M1247.5 141.1v1.8M1251.6 141.1v1.8M1255.8 141.1v1.8M1260.0 141.1v1.8M1264.1 141.1v1.8M1268.3 141.1v1.8" fill="none" stroke="#77E8CB" stroke-width="2.75" stroke-linecap="round"/>
+  </g>
+  <g>
+    <text x="770" y="227" fill="#FFBE8A" font-size="24" font-weight="600">Turn 15</text>
+    <circle cx="875" cy="219" r="2.6" fill="#85a9aa"/>
+    <text x="896" y="227" fill="#EEF6F6" font-size="24">Topic refusal</text>
+    <text x="1372" y="227" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="22" fill="#FFBE8A">4.32 s</text>
+    <path d="M770 291H1372" stroke="#A6C7C9" stroke-opacity=".27" stroke-dasharray="3 6" stroke-width="1.6"/>
+    <path d="M772.1 287.7v6.6M776.3 281.8v18.4M780.4 288.7v4.5M784.6 288.7v4.7M788.8 289.8v2.3M792.9 290.0v2.0M797.1 290.0v1.9M801.3 290.0v1.9M805.4 290.0v1.9M809.6 269.0v43.9M813.8 255.6v70.9M818.0 247.0v87.9M822.1 244.2v93.6M826.3 256.2v69.6M830.5 263.6v54.8M834.6 263.3v55.3M838.8 259.8v62.3M843.0 253.6v74.7M847.1 265.4v51.1M851.3 268.6v44.8M855.5 259.9v62.3M859.7 256.9v68.2M863.8 266.5v49.1M868.0 280.2v21.5M872.2 281.2v19.6M876.3 262.9v56.2M880.5 255.1v71.9M884.7 256.6v68.9M888.8 257.4v67.1M893.0 266.6v48.8M897.2 274.6v32.8M901.4 274.5v32.9M905.5 263.4v55.2M909.7 254.5v73.0M913.9 258.8v64.4M918.0 266.3v49.5M922.2 283.5v14.9M926.4 283.5v15.0M930.5 277.5v26.9M934.7 261.6v58.8M938.9 270.6v40.7M943.1 285.6v10.9M947.2 281.0v20.1M951.4 261.1v59.8M955.6 259.1v63.7M959.7 277.2v27.6M963.9 274.4v33.2M968.1 251.1v79.7M972.2 264.4v53.3M976.4 266.8v48.4M980.6 265.1v51.8M984.8 264.1v53.9M988.9 263.0v55.9M993.1 261.5v59.0M997.3 253.3v75.4M1001.4 252.0v78.0M1005.6 252.2v77.6M1009.8 251.5v78.9M1013.9 254.9v72.2M1018.1 261.2v59.6M1022.3 270.9v40.2M1026.5 285.8v10.4M1030.6 289.7v2.5M1034.8 289.4v3.3M1039.0 289.1v3.8M1043.1 289.0v4.1M1047.3 288.4v5.2M1051.5 288.4v5.2M1055.6 288.5v4.9M1059.8 289.8v2.4M1064.0 289.8v2.3M1068.2 290.0v2.1M1072.3 290.1v1.8M1076.5 270.7v40.6M1080.7 249.7v82.5M1084.8 270.6v40.7M1089.0 265.3v51.4M1093.2 251.7v78.7M1097.3 248.9v84.2M1101.5 263.0v56.0M1105.7 268.1v45.8M1109.9 249.5v82.9M1114.0 250.2v81.6M1118.2 267.8v46.3M1122.4 267.9v46.3M1126.5 269.2v43.6M1130.7 255.5v71.1M1134.9 252.1v77.7M1139.0 245.5v91.0M1143.2 253.3v75.5M1147.4 257.6v66.9M1151.6 249.4v83.2M1155.7 255.4v71.2M1159.9 255.1v71.8M1164.1 254.0v74.0M1168.2 255.1v71.8M1172.4 261.2v59.5M1176.6 263.0v56.1M1180.7 269.1v43.8M1184.9 274.3v33.4M1189.1 275.8v30.4M1193.3 276.1v29.9M1197.4 277.2v27.6M1201.6 278.6v24.7M1205.8 270.1v41.9M1209.9 260.1v61.9M1214.1 256.9v68.1M1218.3 267.4v47.2M1222.4 281.0v20.0M1226.6 286.2v9.6M1230.8 281.8v18.4M1235.0 267.2v47.5M1239.1 247.8v86.4M1243.3 254.3v73.5M1247.5 279.3v23.3M1251.6 251.7v78.5M1255.8 255.2v71.6M1260.0 254.6v72.9M1264.1 250.8v80.5M1268.3 257.6v66.8M1272.5 265.3v51.4M1276.7 274.8v32.5M1280.8 277.7v26.6M1285.0 277.0v28.0M1289.2 271.2v39.5M1293.3 260.3v61.4M1297.5 271.0v40.0M1301.7 283.3v15.4M1305.8 275.0v32.1M1310.0 254.2v73.6M1314.2 251.4v79.3M1318.4 246.8v88.5M1322.5 250.7v80.7M1326.7 269.3v43.5M1330.9 285.6v10.8M1335.0 288.9v4.1M1339.2 289.9v2.1M1343.4 290.1v1.9M1347.5 290.1v1.8M1351.7 290.0v2.0M1355.9 289.0v4.0M1360.1 290.1v1.9M1364.2 290.1v1.8M1368.4 290.1v1.8" fill="none" stroke="#FFBE8A" stroke-width="2.75" stroke-linecap="round"/>
+  </g>
+  </g>
+</svg>
