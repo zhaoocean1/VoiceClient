@@ -1,12 +1,54 @@
 ![VoiceClient — A Client Simulation Framework for Counselor Training. Waveforms of two deliveries of the same Mandarin sentence, lasting 3.60 and 4.32 seconds.](voiceclient.svg)
 
-**VoiceClient** lets counselors practice conversations with simulated clients who can hesitate, disagree or choose to share more. After each exchange, the system updates the client’s psychological state from both speakers’ words. That state, the client’s intent and the dialogue act guide how the reply sounds.
+<p align="center">
+  <a href="#why-context-matters"><strong>Case study</strong></a> &nbsp; · &nbsp;
+  <a href="#how-it-works"><strong>Framework</strong></a> &nbsp; · &nbsp;
+  <a href="#bilingual-transcripts"><strong>Conversations</strong></a> &nbsp; · &nbsp;
+  <a href="#expert-evaluation"><strong>Evaluation</strong></a>
+</p>
 
-*The waveforms show the same Mandarin sentence spoken twice. In Turn 14, the client expresses uncertainty. In Turn 15, the same words signal reluctance to discuss the topic further.*
+**VoiceClient** simulates a Mandarin-speaking client for counselor training. Trainees can practice noticing when a client starts to open up, challenges an interpretation or wants to leave a topic alone.
+
+A client can feel calmer and still want to keep something private. VoiceClient separates **what a client knows** from **what they are ready to share**. It follows the exchange turn by turn, using both emotion and conversational intent to plan how each reply should sound.
+
+<details>
+<summary><strong>中文简介</strong></summary>
+
+VoiceClient 是面向心理咨询师训练的普通话来访者模拟系统。初学者可以借此练习判断来访者的意愿。对方是想继续说、需要一点时间，还是希望先把话题放下？
+
+模拟来访者有自己的经历，也会记住之前的谈话。系统把“知道什么”和“愿意说多少”分开处理。每轮回答确定后，系统结合双方的发言更新心理状态，再根据来访者的情绪、表达意图和这句话在当下的作用，规划语气、节奏与停顿。
+
+</details>
+
+## Why context matters
+
+In **S06**, a parent worries that their child stays up late doing homework. The two waveforms above show the parent saying exactly the same words twice.
+
+> 我还没想好具体怎么问，怕问多了老师觉得我事多。<br>
+> *I still haven't figured out how to ask. I'm afraid the teacher will think I'm making a fuss if I ask too many questions.*
+
+| Turn | What the counselor does | How VoiceClient plans the reply |
+| --- | --- | --- |
+| **14** · 00:13.3 | Asks whether the parent plans to speak with the teacher about homework. | **Uncertainty** calls for a hesitant delivery, as if weighing an answer. |
+| **15** · 00:33.5 | Suggests specific words the parent could use. | **Topic refusal** calls for a clear ending that signals a boundary. |
+
+Both replies have the same emotion cue (*slightly dissatisfied*) and expression intent (*guarded reply*). What changes is the dialogue act VoiceClient assigns to the sentence in light of the counselor’s last remark.
+
+**If you were the counselor, would you suggest another way to ask or give the parent room to set the topic aside?**
+
+## How it works
+
+![One turn in VoiceClient. The client selects and verifies a reply, updates their state from both speakers’ words and plans how to deliver the reply.](framework.svg)
+
+**The client chooses what to share.** VoiceClient transcribes the counselor’s speech and draws on the client’s profile, memories and prior state to draft a reply. It checks the draft against known facts and disclosure limits. A brief answer or a refusal can be a valid response.
+
+**Both sides of the exchange shape the next state.** Once the reply is final, VoiceClient uses the counselor’s words and the client’s verified reply to update seven dimensions. Trust, defense and working alliance describe the relationship. Anger, anxiety and sadness track emotion. Fatigue tracks the client’s energy over the session.
+
+**The updated state guides the voice.** VoiceClient selects the strongest of the three emotions and adjusts its intensity to reflect how openly the client tends to express it. Expression intent shapes the speaking style, while the dialogue act guides delivery of the specific sentence. A speech synthesizer uses the same reference voice throughout the session. The updated state and verified memories carry into the next turn.
 
 ## Bilingual transcripts
 
-These three simulated conversations are in Mandarin. Each turn includes the original Chinese and an English translation. Timestamps mark the start of each speaker’s turn within the clip.
+Both speakers are simulated. Expand a case to read consecutive turns in the original Mandarin and in English. Each timestamp marks the start of an utterance within the excerpt.
 
 <details>
 <summary><strong>S02 · Late to the morning meeting</strong> &nbsp; / &nbsp; 早会迟到 · Turns 10–12</summary>
@@ -43,6 +85,8 @@ You were packed in so tight you could barely move, and you had an important meet
 Mm… It wasn’t just the crowding. What really got to me was walking in and seeing everyone looking at their phones or talking. I was the only one standing there in the doorway. That felt… pretty awful.<br>
 嗯……其实也不光是挤。主要是我进门的时候，大家都在看手机或者说话，就我一个人站在门口，那个感觉……挺难受的。
 
+> **For practice** · When does the client shift from describing the crowded commute to explaining what hurt about arriving late?
+
 </details>
 
 <details>
@@ -69,6 +113,8 @@ You did all that, and none of it showed up in your evaluation. Anyone would feel
 
 Different?<br>If he meant something different, he could’ve said so before he wrote it down, couldn’t he? And what did he do? He put the form down and walked off.<br>How am I supposed to guess what counts as initiative in his book? Do I have to take the initiative to chase him down and ask before it counts?<br>
 不一样？<br>他要是觉得不一样，他写之前总该跟我说一句吧。结果呢，表往那一放，人走了。<br>你让我怎么猜他心里的“主动性”是什么标准？难道得我主动去追着他问，才算“主动”吗？
+
+> **For practice** · What does the intern want the counselor to understand before considering another interpretation of the evaluation?
 
 </details>
 
@@ -97,4 +143,27 @@ It’s understandable to hold back if you’re worried the teacher will think yo
 I still haven't figured out how to ask. I'm afraid the teacher will think I'm making a fuss if I ask too many questions.<br>
 我还没想好具体怎么问，怕问多了老师觉得我事多。
 
+> **For practice** · What changed in the counselor’s approach between the two identical replies?
+
 </details>
+
+## Expert evaluation
+
+Three psychology experts independently rated 32 simulated sessions across 15 fictional cases without knowing which system produced each one. For **6 cases**, all three versions were available, giving **18 sessions and 242 turns** for comparison. Each case contributed one session per version and had equal weight. Scores range from 1 to 5.
+
+- **Baseline** used the case history and conversation so far, with neutral speech.
+- **Frozen** included memory, selective disclosure, reply verification and speech planning, with the client’s state held at its initial values.
+- **Full** used the same components as Frozen and updated the client’s state after every exchange.
+
+| Mean expert rating | Baseline | Frozen | Full |
+| --- | ---: | ---: | ---: |
+| Speech naturalness | 3.11 | 3.55 | **4.28** |
+| Speech–context fit | 3.11 | 3.61 | **4.33** |
+| Client realism | 3.17 | 3.68 | **4.23** |
+| Narrative consistency | 3.11 | 4.13 | **4.37** |
+| Response rationality | 3.06 | 3.89 | **4.14** |
+| Perceived training utility | 2.94 | 3.91 | **4.25** |
+
+The largest differences between Full and Frozen were in **speech naturalness (+0.73)** and **speech–context fit (+0.72)**. Within each Full session, the emotion cue stayed constant. Even so, the synthesis prompt changed in **58 of 82** consecutive pairs of client replies (70.7%).
+
+These are descriptive ratings of simulated sessions with an AI counselor. Experts chose which recordings to play. Whether listeners can reliably hear the intended shifts and whether practice improves trainees’ skills remain open questions.
