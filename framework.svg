@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="398" viewBox="0 0 1280 398" role="img" aria-labelledby="title desc">
+  <title id="title">One turn in VoiceClient</title>
+  <desc id="desc">The client chooses and verifies a reply. Both speakers' words inform the state update. The updated state, expression intent and dialogue act guide speech. Memory and state carry into the next turn.</desc>
+  <defs>
+    <path id="arrow" d="M0 0h30m-9-9 9 9-9 9" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  </defs>
+  <rect width="1280" height="398" rx="24" fill="#F1F6F8"/>
+  <g fill="#fff" stroke="#CDDFE3" stroke-width="2">
+    <rect x="21" y="21" width="584" height="292" rx="18"/>
+    <rect x="675" y="21" width="584" height="292" rx="18"/>
+  </g>
+  <g stroke="#DDE8EB" stroke-width="2">
+    <path d="M49 109H577M703 109H1231M49 175H577M703 175H1231M49 241H577M703 241H1231"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="48" y="44" width="58" height="44" rx="11" fill="#CFF4EA"/>
+    <rect x="702" y="44" width="58" height="44" rx="11" fill="#FFE1C8"/>
+    <g text-anchor="middle" font-weight="700" font-size="24">
+      <text x="77" y="74" fill="#086756">01</text>
+      <text x="731" y="74" fill="#99431C">02</text>
+    </g>
+    <g fill="#102D3F" font-size="33" font-weight="700">
+      <text x="124" y="77">What to say</text>
+      <text x="778" y="77">How to say it</text>
+    </g>
+    <g font-size="24" fill="#344F5D">
+      <text x="49" y="150">Profile and memory</text>
+      <text x="49" y="216">Facts and limits</text>
+      <text x="49" y="282">Question and reply</text>
+      <text x="703" y="150">State + expressiveness</text>
+      <text x="703" y="216">Expression intent</text>
+      <text x="703" y="282">Dialogue act</text>
+    </g>
+    <g font-size="24" font-weight="600" fill="#086756">
+      <text x="364" y="150">What to share</text>
+      <text x="364" y="216">Verified reply</text>
+      <text x="364" y="282">Updated state</text>
+    </g>
+    <g font-size="24" font-weight="600" fill="#99431C">
+      <text x="1016" y="150">Emotion + intensity</text>
+      <text x="1016" y="216">Speaking style</text>
+      <text x="1016" y="282">Delivery cue</text>
+    </g>
+    <g stroke="#229C89">
+      <use href="#arrow" x="309" y="142"/><use href="#arrow" x="309" y="208"/><use href="#arrow" x="309" y="274"/>
+    </g>
+    <g stroke="#D77A44">
+      <use href="#arrow" x="968" y="142"/><use href="#arrow" x="968" y="208"/><use href="#arrow" x="968" y="274"/>
+    </g>
+    <circle cx="640" cy="167" r="25" fill="#173849"/>
+    <use href="#arrow" x="625" y="167" stroke="#fff"/>
+    <path d="M1086 314v25q0 17-17 17H211q-17 0-17-17v-18m-9 10 9-10 9 10" fill="none" stroke="#597784" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="316" y="331" width="648" height="48" fill="#F1F6F8"/>
+    <text x="640" y="364" fill="#264958" font-size="24" font-weight="600" text-anchor="middle">Updated state and memory guide the next turn</text>
+  </g>
+</svg>
